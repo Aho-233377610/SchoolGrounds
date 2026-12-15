@@ -4,6 +4,10 @@
     "genre": "対戦",
     "desc": "ハンドスピナーで戦うタワーディフェンス",
     "url": "https://sha-k023.github.io/Spinner_defence/",
+    "image": "tds1.png",
+    "screenshots": [
+      { "src": "tds1.png", "caption": "開始画面" }
+    ],
     "intro": [
       "ハンドスピナーで敵をぶっ倒せ！！　迫りくる敵から拠点を守り抜くタワーディフェンスゲーム"
     ],
@@ -14,16 +18,16 @@
       "対応": "PC・スマートフォン",
       "料金": "無料"
     }
-      "image": "tds1.png",
-    "screenshots": [
-      { "src": "tds1.png", "caption": "開始画面" }
-    ],
   },
   {
     "name": "P2P-Shot",
     "genre": "対戦",
     "desc": "とにかくビリヤード",
     "url": "https://lichess.org/ja",
+    "image": "pss1.png",
+    "screenshots": [
+      { "src": "pss1.png" }
+    ],
     "intro": [
       "P2P技術を用いたサーバーレス対戦ビリヤードです。",
       "初心者向けの練習や、コンピュータ相手のゲームも用意されているので、ビリヤードを始めたばかりでも遊びやすいです。"
@@ -34,10 +38,6 @@
       "対応": "PC・スマートフォン",
       "料金": "無料"
     }
-        "image": "pss1.png",
-    "screenshots": [
-      { "src": "pss1.png" }
-    ],
   },
   {
     "name": "MagicClicker",
