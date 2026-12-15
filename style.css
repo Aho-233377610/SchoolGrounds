@@ -81,6 +81,12 @@ input[type=search]{width:190px;padding:6px 2px;border:0;border-bottom:1.5px soli
 .k5 .art{background:repeating-linear-gradient(0deg,var(--fg) 0 5px,transparent 5px 14px);-webkit-mask-image:linear-gradient(to top,#000 0 36%,transparent 36.5%);mask-image:linear-gradient(to top,#000 0 36%,transparent 36.5%)}
 /* 6: ドット */
 .k6 .art{background:radial-gradient(var(--fg) 3px,transparent 3.5px) 0 0/16px 16px;-webkit-mask-image:linear-gradient(135deg,transparent 54%,#000 54.5%);mask-image:linear-gradient(135deg,transparent 54%,#000 54.5%)}
+/* 外部：別サイトへ飛ぶイメージの斜め矢印 */
+.kx{--bg:#6a4c93;--fg:#f4f0e6}
+.kx .jacket{container-type:inline-size}
+.kx .art{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--fg) 12%,transparent) 0 2px,transparent 2px 14px)}
+.kx .art::before{content:"";position:absolute;right:8%;bottom:14%;width:46%;aspect-ratio:1;border:3px solid var(--fg);border-radius:8px;background:color-mix(in srgb,var(--fg) 14%,transparent)}
+.kx .art::after{content:"↗";position:absolute;right:4%;bottom:10%;font-size:52cqw;font-weight:900;line-height:1;color:var(--fg)}
 
 .cap{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;margin-top:16px}
 .d{margin:0;font-size:.85rem;color:var(--sub);line-height:1.65}
