@@ -4,7 +4,6 @@
     "genre": "対戦",
     "desc": "ハンドスピナーで戦うタワーディフェンス",
     "url": "https://sha-k023.github.io/Spinner_defence/",
-    "image": "tds1.png",
     "screenshots": [
       { "src": "tds1.png", "caption": "開始画面" }
     ],
@@ -24,7 +23,6 @@
     "genre": "対戦",
     "desc": "とにかくビリヤード",
     "url": "https://lichess.org/ja",
-    "image": "pss1.png",
     "screenshots": [
       { "src": "pss1.png" }
     ],
@@ -44,7 +42,7 @@
     "genre": "放置",
     "desc": "「クリック」「詠唱」「拡張」魔法をテーマにした新感覚クリッカー",
     "url": "https://sha-k023.github.io/clicker/",
-    "image": "mcs3.png",
+
     "screenshots": [
       { "src": "mcs1.png", "caption": "刻印で呪文を強化する画面" },
       { "src": "mcs2.png", "caption": "ゲーム開始直後の画面" }
