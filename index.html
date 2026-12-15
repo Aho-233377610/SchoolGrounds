@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SchoolGround | ブラウザゲームまとめ</title>
+<meta name="description" content="インストール不要で遊べるブラウザゲームのまとめサイト">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header><span><a class="home" href="#/">SCHOOLGROUND</a><em> / BROWSER GAME CATALOG</em></span><span>VOL. 01</span></header>
+</div>
+
+<div id="home">
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>School<br>Ground</h1>
+        <p>学校でも遊べる、ブラウザゲーム集です。</p>
+        <button type="button" class="shuffle" id="random"><i aria-hidden="true">▶</i><span>SHUFFLE<br>おまかせ再生</span></button>
+      </div>
+      <div class="vinyl" aria-hidden="true">
+        <div class="label">
+          <div><b>SCHOOLGROUND</b><small>Selected Browser Games</small></div>
+          <div class="low"><ul class="mini" id="mini"></ul><span class="side">SIDE A ・ STEREO</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="bar"><div class="wrap">
+    <div class="cats" id="cats"></div>
+    <input type="search" id="q" placeholder="ゲームを検索" aria-label="ゲームを検索">
+  </div></div>
+  <main class="wrap">
+    <div class="meta"><span id="title">ALL GENRES</span><span id="count" aria-live="polite"></span></div>
+    <ul class="shelf" id="grid"></ul>
+    <div id="empty" hidden>該当するゲームがありません。</div>
+    <noscript>ゲーム一覧の表示にはJavaScriptを有効にしてください。</noscript>
+  </main>
+</div>
+
+<section id="detail" class="wrap detail" hidden></section>
+
+<dialog id="lb" class="lb" aria-label="画像の拡大表示">
+  <button type="button" class="lbx" id="lbx" aria-label="閉じる">✕</button>
+  <img id="lbimg" alt="">
+  <p id="lbcap"></p>
+</dialog>
+
+<footer class="wrap">Copyright © 2026 Sha-k023 All rights</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
