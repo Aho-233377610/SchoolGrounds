@@ -20,7 +20,7 @@ const hrefOf = g => "#/" + encodeURIComponent(idOf(g));
 const noOf = g => "SG-" + String(LIST.indexOf(g) + 1).padStart(3, "0");
 // 「外部」ジャンルは専用デザイン(kx)。色の割り当て順には数えない
 const EXT = "外部";
-const kOf = g => g.genre === EXT ? "kx" : "k" + (GENRES.filter(x => x !== EXT).indexOf(g.genre) % 7);
+const kOf = g => g.genre === EXT ? "kx" : "k" + (GENRES.filter(x => x !== EXT).indexOf(g.genre) % 14);
 const list = v => v == null ? [] : Array.isArray(v) ? v : [v];
 
 function el(tag, cls, text) {
