@@ -18,7 +18,9 @@ const imgSrc = v => /^([a-z][a-z0-9+.-]*:|\/|\.)/i.test(v) || v.includes("/") ? 
 const idOf = g => g.id || g.name.toLowerCase().replace(/\s+/g, "-");
 const hrefOf = g => "#/" + encodeURIComponent(idOf(g));
 const noOf = g => "SG-" + String(LIST.indexOf(g) + 1).padStart(3, "0");
-const kOf = g => "k" + (GENRES.indexOf(g.genre) % 7);
+// 「外部」ジャンルは専用デザイン(kx)。色の割り当て順には数えない
+const EXT = "外部";
+const kOf = g => g.genre === EXT ? "kx" : "k" + (GENRES.filter(x => x !== EXT).indexOf(g.genre) % 7);
 const list = v => v == null ? [] : Array.isArray(v) ? v : [v];
 
 function el(tag, cls, text) {
