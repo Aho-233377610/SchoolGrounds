@@ -129,9 +129,6 @@ footer::before{content:"";position:absolute;top:0;left:32px;right:32px;height:3p
 .dcover{position:relative;max-width:460px}
 .dcover .disc{transform:translateX(17%) rotate(40deg)}
 .dcover .jacket{transform:translateX(-4px) rotate(-1deg)}
-/* 「このゲームで遊ぶ」を押したとき：レコードが出てきて回る */
-.dcover.eject .disc{transform:translateX(46%) rotate(400deg);box-shadow:0 14px 30px rgba(0,0,0,.4);transition:transform .85s cubic-bezier(.2,.8,.2,1),box-shadow .85s}
-.dcover.eject .jacket{transform:translateX(-14px) rotate(-3deg)}
 .kicker{margin:0 0 12px;font-size:.72rem;font-weight:800;letter-spacing:.24em;color:var(--red)}
 .dname{margin:0 0 20px;font-size:clamp(2.4rem,6vw,4.6rem);font-weight:900;line-height:1.02;letter-spacing:-.04em;overflow-wrap:anywhere;outline:0}
 .dlead{margin:0 0 28px;font-size:1.15rem;font-weight:700;line-height:1.7}
@@ -192,9 +189,18 @@ input[type=search]{width:100%;margin-bottom:12px}
 footer::before{left:18px;right:18px}
 .rec:hover .disc,.rec:focus-within .disc{transform:translateX(12%) rotate(140deg)}
 }
-@media (prefers-reduced-motion:reduce){
-*{transition:none!important;animation:none!important}
-/* 「このゲームで遊ぶ」のレコードの動きだけは、視覚効果を減らす設定でも再生する */
-.dcover.eject .disc{transition:transform .85s cubic-bezier(.2,.8,.2,1),box-shadow .85s!important}
-.dcover.eject .jacket{transition:transform .35s cubic-bezier(.2,.8,.2,1)!important}
-}
+/* ---- 「このゲームで遊ぶ」を押したときの演出 ---- */
+.ov{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;background:rgba(10,10,12,.82);opacity:0;transition:opacity .3s}
+.ov.in{opacity:1}
+.ovbox{position:relative;width:min(56vw,280px);transform:scale(.85);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.ov.in .ovbox{transform:scale(1)}
+.ov.out .ovbox{transform:translateX(-14%) scale(1)}
+.ovbox .disc{transform:none;transition:transform .8s cubic-bezier(.2,.8,.2,1),box-shadow .8s}
+.ov.out .ovbox .disc{transform:translateX(52%) rotate(540deg);box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.ovbox .jacket{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.ov.out .ovbox .jacket{transform:translateX(-4px) rotate(-2deg)}
+.ovbox .name{font-size:clamp(1.1rem,5vw,1.5rem)}
+.ovtxt{margin:0;color:var(--cream);font-size:.78rem;font-weight:800;letter-spacing:.24em;text-align:center}
+
+/* 視覚効果を減らす設定では動きを止める。ただし上の演出（.ov）は再生する */
+@media (prefers-reduced-motion:reduce){*:not(.ov):not(.ov *){transition:none!important;animation:none!important}}
