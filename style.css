@@ -129,6 +129,9 @@ footer::before{content:"";position:absolute;top:0;left:32px;right:32px;height:3p
 .dcover{position:relative;max-width:460px}
 .dcover .disc{transform:translateX(17%) rotate(40deg)}
 .dcover .jacket{transform:translateX(-4px) rotate(-1deg)}
+/* 「このゲームで遊ぶ」を押したとき：レコードが出てきて回る */
+.dcover.eject .disc{transform:translateX(46%) rotate(400deg);box-shadow:0 14px 30px rgba(0,0,0,.4);transition:transform .85s cubic-bezier(.2,.8,.2,1),box-shadow .85s}
+.dcover.eject .jacket{transform:translateX(-14px) rotate(-3deg)}
 .kicker{margin:0 0 12px;font-size:.72rem;font-weight:800;letter-spacing:.24em;color:var(--red)}
 .dname{margin:0 0 20px;font-size:clamp(2.4rem,6vw,4.6rem);font-weight:900;line-height:1.02;letter-spacing:-.04em;overflow-wrap:anywhere;outline:0}
 .dlead{margin:0 0 28px;font-size:1.15rem;font-weight:700;line-height:1.7}
