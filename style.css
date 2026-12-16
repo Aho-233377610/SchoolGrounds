@@ -190,17 +190,17 @@ footer::before{left:18px;right:18px}
 .rec:hover .disc,.rec:focus-within .disc{transform:translateX(12%) rotate(140deg)}
 }
 /* ---- 「このゲームで遊ぶ」を押したときの演出 ---- */
-.ov{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;background:rgba(10,10,12,.95);opacity:0;transition:opacity .3s}
+.ov{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;background:rgba(244,240,230,.96);opacity:0;transition:opacity .3s}
 .ov.in{opacity:1}
 .ovbox{position:relative;width:min(56vw,280px);transform:scale(.85);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .ov.in .ovbox{transform:scale(1)}
 .ov.out .ovbox{transform:translateX(-14%) scale(1)}
 .ovbox .disc{transform:none;transition:transform .8s cubic-bezier(.2,.8,.2,1),box-shadow .8s}
-.ov.out .ovbox .disc{transform:translateX(52%) rotate(540deg);box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.ov.out .ovbox .disc{transform:translateX(52%) rotate(540deg);box-shadow:0 14px 30px rgba(0,0,0,.3)}
 .ovbox .jacket{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .ov.out .ovbox .jacket{transform:translateX(-4px) rotate(-2deg)}
 .ovbox .name{font-size:clamp(1.1rem,5vw,1.5rem)}
-.ovtxt{margin:0;color:var(--cream);font-size:.78rem;font-weight:800;letter-spacing:.24em;text-align:center}
+.ovtxt{margin:0;color:var(--ink);font-size:.78rem;font-weight:800;letter-spacing:.24em;text-align:center}
 
 /* 視覚効果を減らす設定では動きを止める。ただし上の演出（.ov）は再生する */
 @media (prefers-reduced-motion:reduce){*:not(.ov):not(.ov *){transition:none!important;animation:none!important}}
