@@ -159,7 +159,6 @@ function renderDetail(g) {
       cover.classList.remove("eject");
       ejecting = false;
     };
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return go();
     ejecting = true;
     cover.classList.add("eject");
     setTimeout(go, 850);
