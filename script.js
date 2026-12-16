@@ -147,21 +147,27 @@ function renderDetail(g) {
 
   const play = el("a", "playbtn", "このゲームで遊ぶ ↗");
   play.href = g.url; play.target = "_blank"; play.rel = "noopener noreferrer";
-  // 押すとレコードがジャケットから出てきて、そのあと外部サイトを開く
-  let ejecting = false;
+  // 押すと画面の中央に小さなジャケットが現れ、レコードが取り出されてから外部サイトを開く
   play.onclick = e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return; // 新しいタブで開く操作はそのまま
     e.preventDefault();
-    if (ejecting) return;
-    const go = () => {
+    if (document.querySelector(".ov")) return;
+    const ov = el("div", "ov");
+    ov.setAttribute("role", "status");
+    const box = el("div", "ovbox " + kOf(g));
+    const d = el("div", "disc");
+    d.setAttribute("aria-hidden", "true");
+    box.append(d, jacket(g, "div"));
+    ov.append(box, el("p", "ovtxt", g.name + " を開いています…"));
+    document.body.append(ov);
+    requestAnimationFrame(() => requestAnimationFrame(() => ov.classList.add("in")));
+    setTimeout(() => ov.classList.add("out"), 300);
+    setTimeout(() => {
       const w = window.open(g.url, "_blank");
       if (w) { try { w.opener = null; } catch (err) {} } else location.href = g.url; // ブロックされたらこのタブで開く
-      cover.classList.remove("eject");
-      ejecting = false;
-    };
-    ejecting = true;
-    cover.classList.add("eject");
-    setTimeout(go, 850);
+      ov.classList.remove("in");
+      setTimeout(() => ov.remove(), 400);
+    }, 1200);
   };
   const fav = el("button", "favbtn", favs.has(g.name) ? "★ お気に入り済み" : "☆ お気に入りに追加");
   fav.type = "button";
