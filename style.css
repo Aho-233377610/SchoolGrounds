@@ -190,7 +190,7 @@ footer::before{left:18px;right:18px}
 .rec:hover .disc,.rec:focus-within .disc{transform:translateX(12%) rotate(140deg)}
 }
 /* ---- 「このゲームで遊ぶ」を押したときの演出 ---- */
-.ov{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;background:rgba(10,10,12,.82);opacity:0;transition:opacity .3s}
+.ov{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;background:rgba(10,10,12,.95);opacity:0;transition:opacity .3s}
 .ov.in{opacity:1}
 .ovbox{position:relative;width:min(56vw,280px);transform:scale(.85);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .ov.in .ovbox{transform:scale(1)}
