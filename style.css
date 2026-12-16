@@ -192,4 +192,9 @@ input[type=search]{width:100%;margin-bottom:12px}
 footer::before{left:18px;right:18px}
 .rec:hover .disc,.rec:focus-within .disc{transform:translateX(12%) rotate(140deg)}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){
+*{transition:none!important;animation:none!important}
+/* 「このゲームで遊ぶ」のレコードの動きだけは、視覚効果を減らす設定でも再生する */
+.dcover.eject .disc{transition:transform .85s cubic-bezier(.2,.8,.2,1),box-shadow .85s!important}
+.dcover.eject .jacket{transition:transform .35s cubic-bezier(.2,.8,.2,1)!important}
+}
